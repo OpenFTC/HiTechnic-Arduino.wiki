@@ -5,7 +5,7 @@ You can create an instance of the servo controller class as follows:
 HiTechnicServoController* someServoController = new HiTechnicServoController(HiTechnicController::DAISY_CHAIN_POSITION_FIRST);
 ```
 
-Once you have created a servo controller object, the following methods can be invoked upon it. However, you will most likely want to use the servo class rather than interfacing with the servo controller directly.
+Once you have created a servo controller object, the following methods can be invoked upon it. However, you will most likely want to use [the servo class](../Servos) rather than interfacing with the servo controller directly.
 
 ```cpp
 //Set the position for a servo
