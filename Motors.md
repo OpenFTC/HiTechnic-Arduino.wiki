@@ -9,6 +9,8 @@ Once you have created a motor object, the following methods can be invoked upon 
 
 ```cpp
 //Set the power for this motor
+//NOTE: Unlike the SDK, the power range is
+//a signed 8-bit integer (-128 to 127)
 void setMotorPower(int8_t power);
 
 //Get the encoder value for this motor
