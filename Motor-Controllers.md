@@ -9,9 +9,13 @@ After you have a motor controller object, the following methods can be invoked u
 
 ```cpp
 //Set the power for a single motor
+//NOTE: Unlike the SDK, the power range is
+//a signed 8-bit integer (-128 to 127)
 void setMotorPower(MotorPort port, int8_t power);
 
 //Set the power for both motors at the same time
+//NOTE: Unlike the SDK, the power range is
+//a signed 8-bit integer (-128 to 127)
 void setMotorPowers(int8_t power1, int8_t power2);
 
 //Get the encoder value for a motor
