@@ -5,7 +5,7 @@ You can create an instance of the motor controller class as follows:
 HiTechnicDcMotorController* someMotorController = new HiTechnicDcMotorController(HiTechnicController::DAISY_CHAIN_POSITION_FIRST);
 ```
 
-After you have a motor controller object, the following methods can be invoked upon it. However, you will most likely wish to use the motor class rather than interfacing with the motor controller directly.
+After you have a motor controller object, the following methods can be invoked upon it. However, you will most likely wish to use [the motor class](../Motors) rather than interfacing with the motor controller directly.
 
 ```cpp
 //Set the power for a single motor
