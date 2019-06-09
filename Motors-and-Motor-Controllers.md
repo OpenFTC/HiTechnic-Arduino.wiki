@@ -8,6 +8,9 @@ HiTechnicDcMotorController driveTrainMotorController(HiTechnicController::DAISY_
 HiTechnicMotor leftDriveMotor(&driveTrainMotorController, HiTechnicDcMotorController::MotorPort::MOTOR_PORT_1);
 HiTechnicMotor rightDriveMotor(&driveTrainMotorController, HiTechnicDcMotorController::MotorPort::MOTOR_PORT_2);
 ```
+---
+
+### Using Motors
 
 Once you have created a motor object, all of the standard methods you're familiar with from the SDK such as `getCurrentPosition` and `setMode` can be invoked upon it. Additionally, you can get/set the PID parameters for the closed loop modes with the following methods:
 
