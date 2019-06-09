@@ -1,6 +1,6 @@
 ### Instantiation
 
-In order to use motors, you will first needs to create an instance of the motor controller class and then attach instances of the motor class to it. For instance:
+In order to use motors, you will first need to create an instance of the motor controller class and then attach instances of the motor class to it. For instance:
 
 ```cpp
 /* Assuming you'd like to declare these on the stack rather than the heap */
