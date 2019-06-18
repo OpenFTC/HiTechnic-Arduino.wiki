@@ -1,0 +1,3 @@
+Here is a wiring diagram for connecting the first controller in the daisy chain to the Arduino. If you only wish to use one controller (no daisy chain) then you may leave the white wire floating, and use `DaisyChainPosition::NONE` when instantiating the controller object.
+
+![there should be an image here, but it didn't load for some reason](https://user-images.githubusercontent.com/26417650/59725767-e8800180-91fc-11e9-8b05-e299089525c4.png)
