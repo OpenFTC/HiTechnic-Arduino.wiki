@@ -4,7 +4,7 @@ In order to use motors, you will first need to create an instance of the motor c
 
 ```cpp
 /* Assuming you'd like to declare these on the stack rather than the heap */
-HiTechnicDcMotorController driveTrainMotorController(HiTechnicController::DAISY_CHAIN_POSITION_FIRST);
+HiTechnicDcMotorController driveTrainMotorController(HiTechnicController::DaisyChainPosition::FIRST);
 HiTechnicMotor leftDriveMotor(&driveTrainMotorController, HiTechnicDcMotorController::MotorPort::PORT_1);
 HiTechnicMotor rightDriveMotor(&driveTrainMotorController, HiTechnicDcMotorController::MotorPort::PORT_2);
 ```
