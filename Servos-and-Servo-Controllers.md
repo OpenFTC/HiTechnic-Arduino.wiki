@@ -4,9 +4,9 @@ In order to use servos, you will first needs to create an instance of the servo 
 
 ```cpp
 /* Assuming you'd like to declare these on the stack rather than the heap */
-HiTechnicServoController servoController1(HiTechnicController::DAISY_CHAIN_POSITION_FIRST);
-HiTechnicServo leftClaw(&servoController1, HiTechnicServoController::SERVO_PORT_1);
-HiTechnicServo rightClaw(&servoController1, HiTechnicServoController::SERVO_PORT_2);
+HiTechnicServoController servoController1(HiTechnicController::DaisyChainPosition::FIRST);
+HiTechnicServo leftClaw(&servoController1, HiTechnicServoController::ServoPort::PORT_1);
+HiTechnicServo rightClaw(&servoController1, HiTechnicServoController::ServoPort::PORT_2);
 ```
 
 ---
