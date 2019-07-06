@@ -4,7 +4,7 @@ In order to use servos, you will first needs to create an instance of the servo 
 
 ```cpp
 /*
- * NOTE: This assumes you have a few "using" statements at the top of your sketch. See the Empty Template examples ketch.
+ * NOTE: This assumes you have a few "using" statements at the top of your sketch. See the Empty Template examples sketch.
  */
 
 /* Assuming you'd like to declare these on the stack rather than the heap */
