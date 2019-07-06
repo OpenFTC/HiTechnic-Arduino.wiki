@@ -4,7 +4,7 @@ In order to use motors, you will first need to create an instance of the motor c
 
 ```cpp
 /*
- * NOTE: This assumes you have a few "using" statements at the top of your sketch. See the Empty Template example sketch.
+ * NOTE: This assumes you have a few "using", "define" and "include" statements at the top of your sketch. See the Empty Template examples sketch.
  */
 
 /* Assuming you'd like to declare these on the stack rather than the heap */
