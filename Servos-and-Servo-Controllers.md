@@ -3,10 +3,14 @@
 In order to use servos, you will first needs to create an instance of the servo controller class and then attach instances of the servo class to it. For instance:
 
 ```cpp
+/*
+ * NOTE: This assumes you have a few "using" statements at the top of your sketch. See the Empty Template examples ketch.
+ */
+
 /* Assuming you'd like to declare these on the stack rather than the heap */
-HiTechnicServoController servoController1(HiTechnicController::DaisyChainPosition::FIRST);
-HiTechnicServo leftClaw(&servoController1, HiTechnicServoController::ServoPort::PORT_1);
-HiTechnicServo rightClaw(&servoController1, HiTechnicServoController::ServoPort::PORT_2);
+HiTechnicServoController servoController1(DaisyChainPosition::FIRST);
+HiTechnicServo leftClaw(&servoController1, ServoPort::PORT_1);
+HiTechnicServo rightClaw(&servoController1, ServoPort::PORT_2);
 ```
 
 ---
