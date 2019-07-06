@@ -3,6 +3,10 @@
 In order to use motors, you will first need to create an instance of the motor controller class and then attach instances of the motor class to it. For instance:
 
 ```cpp
+/*
+ * NOTE: This assumes you have a few "using" statements at the top of your sketch. See the Empty Template example sketch.
+ */
+
 /* Assuming you'd like to declare these on the stack rather than the heap */
 HiTechnicDcMotorController driveTrainMotorController(HiTechnicController::DaisyChainPosition::FIRST);
 HiTechnicMotor leftDriveMotor(&driveTrainMotorController, HiTechnicDcMotorController::MotorPort::PORT_1);
