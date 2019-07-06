@@ -18,6 +18,9 @@ Once you have created a motor object, all of the standard methods you're familia
 void setPIDCoeffs(uint8_t kP, uint8_t kI, uint8_t kD);
 void getPIDCoeffs(uint8_t* out);
 ```
+
+**Important note on using PID mode:** The motor controller's firmware PID implementation was written with the Tetrix encoder (1440CPR) in mind. If you set the power too high when using a Neverest motor (1120CPR encoder) in a PID mode  the control loop will experience runaway integral windup because it thinks the motor should be going faster than it physically can. In order to prevent this, multiply the power you are setting the motor to by `0.77` (derived from `1120/1440`). It is important to note that this ONLY affects PID mode. If you are running in open loop mode, there is no need to multiply the power. Also note that AFAIK, this issue is also present when using the HiTechnic controllers through the Legacy Module and the SDK.
+
 ---
 
 ### Battery Voltage
